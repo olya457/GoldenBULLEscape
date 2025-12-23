@@ -1,4 +1,4 @@
-package com.goldenbullescape
+package com.golden.bull.escape
 
 import android.app.Application
 import com.facebook.react.PackageList

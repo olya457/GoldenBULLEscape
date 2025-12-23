@@ -1,4 +1,4 @@
-package com.goldenbullescape
+package com.golden.bull.escape
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
