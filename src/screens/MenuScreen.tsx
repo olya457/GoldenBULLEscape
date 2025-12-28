@@ -19,8 +19,8 @@ type Props = NativeStackScreenProps<RootStackParamList, 'Menu'>;
 const { width: W, height: H } = Dimensions.get('window');
 const IS_TINY = H < 680;
 const IS_SMALL = H < 750;
-const BG = require('../assets/background2.png');
-const LOGO = require('../assets/logo2.png');
+const BG = require('../assets/background.png');
+const LOGO = require('../assets/logo.png');
 
 const BTN_START = require('../assets/btn_start.png');
 const BTN_STORIES = require('../assets/btn_stories.png');

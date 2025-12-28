@@ -65,7 +65,7 @@ export default function LoaderScreen({ navigation }: Props) {
         position: absolute;
         width: 50%;
         height: 150%;
-        background: #000000;
+        background: #f3eeeeff;
         transform: rotate(calc(var(--rotation) * 1deg)) translate(0, calc(var(--translation) * 1%));
         animation: spinner-fzua35 1s calc(var(--delay) * 1s) infinite ease;
         border-radius: 2px;
